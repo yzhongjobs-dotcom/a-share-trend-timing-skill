@@ -4,6 +4,15 @@
 - [Skill](SKILL.md)｜[正式规则](references/rules.md)｜[报告及局限](REPORT.md)｜[迭代标准](references/release.md)
 - [净值曲线](results/equity.png)｜[分段聚合结果](results/summary.csv)
 
+## 迭代记录
+
+- [第 2 轮](experiments/iteration-02/ITERATION02_REPORT.md)：卖出后的再入场、突破确认、延迟普通退出。
+- [第 3 轮](experiments/iteration-03/ITERATION03_REPORT.md)：用沪深300和创业板 ETF 检验跨标的适用范围。
+- [第 4 轮](experiments/iteration-04/ITERATION04_REPORT.md)：检验上涨趋势中的回踩买点。
+- [第 5 轮](experiments/iteration-05/ITERATION05_REPORT.md)：对比固定回踩事件与滚动换低点。
+
+实验档案不代表现行交易规则。只有通过独立验证及发布闸门的规则变更才会更新 Skill。
+
 ## 复现
 Python ≥3.10，核心无第三方依赖：
 
