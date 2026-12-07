@@ -1,0 +1,39 @@
+{
+  "510500": {
+    "data_grade": "PASS",
+    "basis": "Complete exchange-session coverage, issuer-confirmed material actions, independent end-date OHLC spot check, no full duplicate provider series.",
+    "cap": ".10",
+    "actions": {
+      "2022-08-29": {"ratio": 1.14539},
+      "2024-05-17": {"cash": 0.087},
+      "2025-01-16": {"cash": 0.091},
+      "2026-01-16": {"cash": 0.062},
+      "2026-07-15": {"cash": 0.149}
+    },
+    "references": [
+      "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-02-25/510500_20260225_NGX2.pdf#page=27",
+      "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2022-08-23/510500_20220823_1_aMMa3ZNB.pdf",
+      "https://www.sse.com.cn/assortment/options/disclo/update/c/c_20260109_10804701.shtml",
+      "https://www.sse.com.cn/assortment/options/disclo/update/c/c_20260708_10824766.shtml",
+      "https://cn.investing.com/etfs/china-southern-csi-500-historical-data"
+    ]
+  },
+  "512100": {
+    "data_grade": "PASS",
+    "basis": "Only missing comparison session 2022-09-02, actual suspension at reverse split. Issuer-confirmed material actions, independent end-date OHLC spot check, no full duplicate provider series.",
+    "cap": ".10",
+    "actions": {
+      "2022-09-05": {"ratio": 0.36555},
+      "2025-01-15": {"cash": 0.037},
+      "2026-01-19": {"cash": 0.041}
+    },
+    "references": [
+      "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20161103_4198624.shtml",
+      "https://www.nffund.com/DownLoader.java?filePath=%252Fmain%252Ffiles%252F2022%252F07%252F29%252F924600944169.pdf&utf8=1",
+      "https://static.cninfo.com.cn/finalpage/2022-09-01/1214507899.PDF",
+      "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-01-10/512100_20250110_TKLR.pdf",
+      "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-14/512100_20260114_6DR4.pdf#page=2",
+      "https://cn.investing.com/etfs/512100-historical-data"
+    ]
+  }
+}
