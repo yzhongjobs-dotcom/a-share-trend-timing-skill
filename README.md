@@ -10,6 +10,7 @@
 - [第 3 轮](experiments/iteration-03/ITERATION03_REPORT.md)：用沪深300和创业板 ETF 检验跨标的适用范围。
 - [第 4 轮](experiments/iteration-04/ITERATION04_REPORT.md)：检验上涨趋势中的回踩买点。
 - [第 5 轮](experiments/iteration-05/ITERATION05_REPORT.md)：对比固定回踩事件与滚动换低点。
+- [第 6 轮](experiments/iteration-06/ITERATION06_REPORT.md)：独立检验深回踩恢复和无明显回踩的再加速。
 
 实验档案不代表现行交易规则。只有通过独立验证及发布闸门的规则变更才会更新 Skill。
 
