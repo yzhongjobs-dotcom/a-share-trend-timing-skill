@@ -1,0 +1,3587 @@
+{
+  "rules": [
+    {
+      "name": "buy_hold",
+      "method": "hold",
+      "n": 20,
+      "stage": 0.3,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "ma30",
+      "method": "ma",
+      "n": 20,
+      "stage": 0.3,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "donchian40_20",
+      "method": "don",
+      "n": 20,
+      "stage": 0.3,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "v4",
+      "method": "v4",
+      "n": 20,
+      "stage": 1,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": false
+    },
+    {
+      "name": "v4_no_fast",
+      "method": "v4",
+      "n": 20,
+      "stage": 1,
+      "reversal": false,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": false
+    },
+    {
+      "name": "v4_plus_cont",
+      "method": "v4",
+      "n": 20,
+      "stage": 1,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "staged20",
+      "method": "staged",
+      "n": 20,
+      "stage": 0.3,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "staged20_no_fast",
+      "method": "staged",
+      "n": 20,
+      "stage": 0.3,
+      "reversal": false,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    },
+    {
+      "name": "staged30",
+      "method": "staged",
+      "n": 30,
+      "stage": 0.3,
+      "reversal": true,
+      "atr_mult": 1.0,
+      "confirm": 3,
+      "continuation": true
+    }
+  ],
+  "start": "2021-03-01",
+  "end": "2026-12-04",
+  "market": {
+    "index_sessions": 1678,
+    "ETF_sessions": 1469,
+    "ETF_raw_adjust_diff_days": 0,
+    "missing": {
+      "missing_before_launch": 209
+    }
+  },
+  "selected": "v4",
+  "score": {
+    "v4": 0.10037875849132916,
+    "v4_no_fast": -0.006057862233083466,
+    "v4_plus_cont": -0.06912950688206987,
+    "staged20": -0.14019177938551508,
+    "staged20_no_fast": -0.18637367080934283,
+    "staged30": -0.17214293088005522
+  },
+  "metrics": {
+    "development": {
+      "buy_hold": {
+        "sessions": 450,
+        "return": -0.27127418036508943,
+        "cagr": -0.16240142823946568,
+        "mdd": -0.45568862275449096,
+        "sharpe": -0.5643034948583011,
+        "calmar": -0.3563868398947539,
+        "turnover_annual": 0.5594405594405595,
+        "fills": 1,
+        "completed_trades": 0,
+        "win_rate": null,
+        "average_win": null,
+        "average_loss": null,
+        "exposure": 1.0,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 1.0,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 1.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "ma30": {
+        "sessions": 450,
+        "return": 0.02362230384821218,
+        "cagr": 0.013160511375635009,
+        "mdd": -0.16296708864146736,
+        "sharpe": 0.1612396714806493,
+        "calmar": 0.08075563897805489,
+        "turnover_annual": 15.672167832167831,
+        "fills": 28,
+        "completed_trades": 14,
+        "win_rate": 0.2857142857142857,
+        "average_win": 0.06462513168582723,
+        "average_loss": -0.02167121133094424,
+        "exposure": 0.43777777777777777,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.6610610951232792,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.8604651162790697
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.65
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.8260869565217391
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3076923076923077
+          }
+        ]
+      },
+      "donchian40_20": {
+        "sessions": 450,
+        "return": -0.11013601274153084,
+        "cagr": -0.06325532389661226,
+        "mdd": -0.27206858418060664,
+        "sharpe": -0.3934110319132033,
+        "calmar": -0.23249771408602482,
+        "turnover_annual": 5.597202797202797,
+        "fills": 10,
+        "completed_trades": 5,
+        "win_rate": 0.2,
+        "average_win": 0.1470447561223549,
+        "average_loss": -0.06133221201665709,
+        "exposure": 0.30444444444444446,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.2875252780586451,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.5348837209302325
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.05
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5652173913043478
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 450,
+        "return": 0.2949419099849613,
+        "cagr": 0.15574004305867972,
+        "mdd": -0.055361284567350566,
+        "sharpe": 1.3951713461735202,
+        "calmar": 2.8131580449368356,
+        "turnover_annual": 3.3583216783216785,
+        "fills": 6,
+        "completed_trades": 3,
+        "win_rate": 1.0,
+        "average_win": 0.09131806893282153,
+        "average_loss": null,
+        "exposure": 0.2,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.5733695652173914,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "v4_no_fast": {
+        "sessions": 450,
+        "return": 0.09991859725451091,
+        "cagr": 0.05478004575898199,
+        "mdd": -0.060837907992065454,
+        "sharpe": 0.5909964195585768,
+        "calmar": 0.9004261909552587,
+        "turnover_annual": 3.3583216783216785,
+        "fills": 6,
+        "completed_trades": 3,
+        "win_rate": 1.0,
+        "average_win": 0.03250912295323616,
+        "average_loss": null,
+        "exposure": 0.1688888888888889,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.4002926421404682,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3076923076923077
+          }
+        ]
+      },
+      "v4_plus_cont": {
+        "sessions": 450,
+        "return": 0.3583666701917889,
+        "cagr": 0.18710608038026932,
+        "mdd": -0.0845712515980035,
+        "sharpe": 1.2283653759153468,
+        "calmar": 2.212407607134035,
+        "turnover_annual": 6.716643356643357,
+        "fills": 12,
+        "completed_trades": 6,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.10470178941358593,
+        "average_loss": -0.04272420298248292,
+        "exposure": 0.33555555555555555,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.7536021233569261,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.7209302325581395
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "staged20": {
+        "sessions": 450,
+        "return": 0.20232894235896315,
+        "cagr": 0.10869745052204483,
+        "mdd": -0.0792594112870667,
+        "sharpe": 0.8056966422084261,
+        "calmar": 1.3714138013006125,
+        "turnover_annual": 6.696298186204932,
+        "fills": 18,
+        "completed_trades": 6,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.07138237383254503,
+        "average_loss": -0.04273309891306071,
+        "exposure": 0.29689192083008586,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.5781347061571334,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.6097564493496826
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.5197145326750022
+          }
+        ]
+      },
+      "staged20_no_fast": {
+        "sessions": 450,
+        "return": 0.12542815456439027,
+        "cagr": 0.0684100248398416,
+        "mdd": -0.08346915937990662,
+        "sharpe": 0.5520999576421824,
+        "calmar": 0.8195844470947172,
+        "turnover_annual": 6.713145362692778,
+        "fills": 18,
+        "completed_trades": 6,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.05405766173857285,
+        "average_loss": -0.04273309891306093,
+        "exposure": 0.2748554103858965,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.4809060085350701,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.6097564493496826
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5283248978596256
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.14595310519668864
+          }
+        ]
+      },
+      "staged30": {
+        "sessions": 450,
+        "return": 0.08095043748816333,
+        "cagr": 0.04455482070301864,
+        "mdd": -0.09007660908722592,
+        "sharpe": 0.4332743792377772,
+        "calmar": 0.4946325261852815,
+        "turnover_annual": 6.266211424958479,
+        "fills": 19,
+        "completed_trades": 7,
+        "win_rate": 0.42857142857142855,
+        "average_win": 0.059249679202269125,
+        "average_loss": -0.02209418844404404,
+        "exposure": 0.21927547198110112,
+        "completed_up_legs": 4,
+        "mid_leg_exposure": 0.301300168254411,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.13015623864394685
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.12640880319066666
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3090460494487472
+          }
+        ]
+      }
+    },
+    "validation": {
+      "buy_hold": {
+        "sessions": 484,
+        "return": 0.04291313082521908,
+        "cagr": 0.02211813848766564,
+        "mdd": -0.4434351775392238,
+        "sharpe": 0.22590549447648264,
+        "calmar": 0.04987907953177484,
+        "turnover_annual": 0.5201410160087847,
+        "fills": 1,
+        "completed_trades": 0,
+        "win_rate": null,
+        "average_win": null,
+        "average_loss": null,
+        "exposure": 1.0,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 1.0,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "ma30": {
+        "sessions": 484,
+        "return": -0.033767929589397117,
+        "cagr": -0.017726360169853406,
+        "mdd": -0.3300575032280416,
+        "sharpe": 0.07303866876531127,
+        "calmar": -0.05370688439585632,
+        "turnover_annual": 27.580997514881812,
+        "fills": 53,
+        "completed_trades": 26,
+        "win_rate": 0.11538461538461539,
+        "average_win": 0.1567774566779098,
+        "average_loss": -0.018193367846461663,
+        "exposure": 0.3884297520661157,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.7583333333333333,
+        "blocked": {},
+        "pending_at_end": "ma_down",
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.875
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.4
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "donchian40_20": {
+        "sessions": 484,
+        "return": -0.1901126522506601,
+        "cagr": -0.10397473864239715,
+        "mdd": -0.32493640191786066,
+        "sharpe": -0.5269707728204943,
+        "calmar": -0.31998488943901243,
+        "turnover_annual": 3.642547535109519,
+        "fills": 7,
+        "completed_trades": 3,
+        "win_rate": 0.3333333333333333,
+        "average_win": 0.0043529198074652165,
+        "average_loss": -0.06209084949787935,
+        "exposure": 0.23760330578512398,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.3333333333333333,
+        "blocked": {
+          "limit_up": 1
+        },
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.0
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 484,
+        "return": 0.5382049796822876,
+        "cagr": 0.25132763684946346,
+        "mdd": -0.19035087719298227,
+        "sharpe": 0.9249944041381303,
+        "calmar": 1.3203387373658462,
+        "turnover_annual": 7.285615211235046,
+        "fills": 14,
+        "completed_trades": 7,
+        "win_rate": 0.5714285714285714,
+        "average_win": 0.15947419735515317,
+        "average_loss": -0.03604739498959778,
+        "exposure": 0.25826446280991733,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.8666666666666667,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "v4_no_fast": {
+        "sessions": 484,
+        "return": 0.28308450622482084,
+        "cagr": 0.13858198844794067,
+        "mdd": -0.19035087719298238,
+        "sharpe": 0.6440382346925834,
+        "calmar": 0.7280344093578452,
+        "turnover_annual": 6.244813038201468,
+        "fills": 12,
+        "completed_trades": 6,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.0867417367929208,
+        "average_loss": -0.03525062723535988,
+        "exposure": 0.22520661157024793,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.6083333333333333,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.625
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.2
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "v4_plus_cont": {
+        "sessions": 484,
+        "return": 0.3838465513640077,
+        "cagr": 0.1842925789301737,
+        "mdd": -0.20541597979412385,
+        "sharpe": 0.726206664550059,
+        "calmar": 0.897167684397675,
+        "turnover_annual": 9.367219557302203,
+        "fills": 18,
+        "completed_trades": 9,
+        "win_rate": 0.4444444444444444,
+        "average_win": 0.15947419735515322,
+        "average_loss": -0.042224474345568995,
+        "exposure": 0.2871900826446281,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.8666666666666667,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "staged20": {
+        "sessions": 484,
+        "return": 0.332898442667946,
+        "cagr": 0.16138705746886317,
+        "mdd": -0.19035087719298238,
+        "sharpe": 0.7114186776515017,
+        "calmar": 0.847839841080664,
+        "turnover_annual": 6.406496914640066,
+        "fills": 23,
+        "completed_trades": 9,
+        "win_rate": 0.4444444444444444,
+        "average_win": 0.1037439405978175,
+        "average_loss": -0.016912250380588367,
+        "exposure": 0.22925800949213004,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.6886888615660961,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.7388478876151399
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.32721869708314816
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "staged20_no_fast": {
+        "sessions": 484,
+        "return": -0.006693020173012987,
+        "cagr": -0.0034904041569325805,
+        "mdd": -0.22500567420002116,
+        "sharpe": 0.06832594335419415,
+        "calmar": -0.015512516159169164,
+        "turnover_annual": 6.082895837444091,
+        "fills": 21,
+        "completed_trades": 8,
+        "win_rate": 0.375,
+        "average_win": 0.025417620718012124,
+        "average_loss": -0.016007280575492812,
+        "exposure": 0.21224667908564632,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.5199647939897242,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.4951216546964451
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.06477272727272727
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "staged30": {
+        "sessions": 484,
+        "return": 0.31312062435320076,
+        "cagr": 0.15238241290858978,
+        "mdd": -0.19035087719298227,
+        "sharpe": 0.692212733199958,
+        "calmar": 0.8005343350958181,
+        "turnover_annual": 4.016352498131411,
+        "fills": 15,
+        "completed_trades": 6,
+        "win_rate": 0.5,
+        "average_win": 0.1169588484506457,
+        "average_loss": -0.012782669147723672,
+        "exposure": 0.16375270714449042,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.6743900454913919,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.6959514393910279
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.32721869708314816
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      }
+    },
+    "test": {
+      "buy_hold": {
+        "sessions": 466,
+        "return": 0.3838227094711246,
+        "cagr": 0.19204440598436134,
+        "mdd": -0.48165529010238894,
+        "sharpe": 0.6310773488414108,
+        "calmar": 0.3987175266849806,
+        "turnover_annual": 0.5402322998889523,
+        "fills": 1,
+        "completed_trades": 0,
+        "win_rate": null,
+        "average_win": null,
+        "average_loss": null,
+        "exposure": 1.0,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 1.0,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "ma30": {
+        "sessions": 466,
+        "return": 0.7515549233244028,
+        "cagr": 0.35405680175378795,
+        "mdd": -0.21349373944754146,
+        "sharpe": 1.2438791504088187,
+        "calmar": 1.6583943054722918,
+        "turnover_annual": 14.593295116900267,
+        "fills": 27,
+        "completed_trades": 13,
+        "win_rate": 0.5384615384615384,
+        "average_win": 0.11030073867928657,
+        "average_loss": -0.020692527092444273,
+        "exposure": 0.4699570815450644,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.5484962406015038,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.45
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.6052631578947368
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.5357142857142857
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.7
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "donchian40_20": {
+        "sessions": 466,
+        "return": 0.3063321988837302,
+        "cagr": 0.15546984584695256,
+        "mdd": -0.23328226561197907,
+        "sharpe": 0.6739027821140552,
+        "calmar": 0.6664451986485216,
+        "turnover_annual": 5.405024160388967,
+        "fills": 10,
+        "completed_trades": 5,
+        "win_rate": 0.4,
+        "average_win": 0.21705691932549154,
+        "average_loss": -0.036653749063158214,
+        "exposure": 0.38197424892703863,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.30547201336675023,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.3
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.39473684210526316
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.21428571428571427
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.5238095238095238
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.4
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 466,
+        "return": 0.8897874783482895,
+        "cagr": 0.41083602333537295,
+        "mdd": -0.131682217396503,
+        "sharpe": 1.623261847107674,
+        "calmar": 3.119905112915294,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.1262204247958516,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4_no_fast": {
+        "sessions": 466,
+        "return": 0.8464234813111753,
+        "cagr": 0.3932359089889399,
+        "mdd": -0.12651160993702415,
+        "sharpe": 1.609892202638794,
+        "calmar": 3.1082989868256967,
+        "turnover_annual": 5.94525646027792,
+        "fills": 11,
+        "completed_trades": 5,
+        "win_rate": 0.8,
+        "average_win": 0.18349004921033218,
+        "average_loss": -0.03207477454052765,
+        "exposure": 0.3540772532188841,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4_plus_cont": {
+        "sessions": 466,
+        "return": 0.8403973789536601,
+        "cagr": 0.39077514297046223,
+        "mdd": -0.16670508915755122,
+        "sharpe": 1.3928166697588815,
+        "calmar": 2.344110458446441,
+        "turnover_annual": 9.1882709565113,
+        "fills": 17,
+        "completed_trades": 8,
+        "win_rate": 0.75,
+        "average_win": 0.12622042479585163,
+        "average_loss": -0.029105020525458714,
+        "exposure": 0.4334763948497854,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.46374269005847957,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.4
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged20": {
+        "sessions": 466,
+        "return": 0.7548064010377584,
+        "cagr": 0.35541550165036195,
+        "mdd": -0.17260302055832322,
+        "sharpe": 1.3450359851373443,
+        "calmar": 2.0591499528843165,
+        "turnover_annual": 6.5311708496613905,
+        "fills": 22,
+        "completed_trades": 8,
+        "win_rate": 0.75,
+        "average_win": 0.11824809066713186,
+        "average_loss": -0.03206671863331273,
+        "exposure": 0.3540220867258325,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.36949175511854593,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.33035203892627674
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.364301364875956
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.885700696360552
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.19099659681877193
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged20_no_fast": {
+        "sessions": 466,
+        "return": 0.742565401547286,
+        "cagr": 0.3502942965553042,
+        "mdd": -0.17113535804046054,
+        "sharpe": 1.3323063637578463,
+        "calmar": 2.0468844110665088,
+        "turnover_annual": 5.879241678998643,
+        "fills": 18,
+        "completed_trades": 6,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.17561873345003437,
+        "average_loss": -0.03206671863331284,
+        "exposure": 0.3415637525717657,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.36949175511854593,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.33035203892627674
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.364301364875956
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.885700696360552
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.1909965968187719
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged30": {
+        "sessions": 466,
+        "return": 0.6389888534371204,
+        "cagr": 0.30628159203248484,
+        "mdd": -0.1726030205583231,
+        "sharpe": 1.2108486205256004,
+        "calmar": 1.7744857015928717,
+        "turnover_annual": 6.208826863291974,
+        "fills": 20,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.10500620413935464,
+        "average_loss": -0.05450427122191848,
+        "exposure": 0.3317346481504815,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.30960025568378724,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.2299322119134009
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.20031690512606856
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.7907559865147631
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.1909965968187719
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      }
+    },
+    "full": {
+      "buy_hold": {
+        "sessions": 1400,
+        "return": 0.04767959313413872,
+        "cagr": 0.00841924953372386,
+        "mdd": -0.5964071856287425,
+        "sharpe": 0.19141075832279422,
+        "calmar": 0.014116613174014907,
+        "turnover_annual": 0.17982017982017987,
+        "fills": 1,
+        "completed_trades": 0,
+        "win_rate": null,
+        "average_win": null,
+        "average_loss": null,
+        "exposure": 1.0,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 1.0,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 1.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "ma30": {
+        "sessions": 1400,
+        "return": 0.7240302258826059,
+        "cagr": 0.10300651493181379,
+        "mdd": -0.36022558362579193,
+        "sharpe": 0.5138994817147859,
+        "calmar": 0.2859500258005511,
+        "turnover_annual": 19.610109890109893,
+        "fills": 109,
+        "completed_trades": 54,
+        "win_rate": 0.25925925925925924,
+        "average_win": 0.10720986196657463,
+        "average_loss": -0.01959507310502991,
+        "exposure": 0.43142857142857144,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.6295991779120576,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.8604651162790697
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.65
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.8260869565217391
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3076923076923077
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.6041666666666666
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.875
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.4
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.45
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.6052631578947368
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.5357142857142857
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.7
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "donchian40_20": {
+        "sessions": 1400,
+        "return": -0.09188208940921394,
+        "cagr": -0.017198968948680116,
+        "mdd": -0.478802934447658,
+        "sharpe": 0.01564382684688044,
+        "calmar": -0.03592076762963173,
+        "turnover_annual": 5.037482517482518,
+        "fills": 28,
+        "completed_trades": 14,
+        "win_rate": 0.2857142857142857,
+        "average_win": 0.14637787864520085,
+        "average_loss": -0.05946000754609867,
+        "exposure": 0.3078571428571429,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.32318570422155346,
+        "blocked": {
+          "limit_up": 1
+        },
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.5348837209302325
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.05
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5652173913043478
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.0
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.5416666666666666
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.0
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.3
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.39473684210526316
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.21428571428571427
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.5238095238095238
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.4
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 1400,
+        "return": 2.764241399376334,
+        "cagr": 0.26946854401998044,
+        "mdd": -0.19035087719298238,
+        "sharpe": 1.1879388417182724,
+        "calmar": 1.4156411989989761,
+        "turnover_annual": 6.296763236763238,
+        "fills": 35,
+        "completed_trades": 17,
+        "win_rate": 0.7647058823529411,
+        "average_win": 0.12839796499955283,
+        "average_loss": -0.03505423987733031,
+        "exposure": 0.285,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.5584000762776506,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.5416666666666666
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4_no_fast": {
+        "sessions": 1400,
+        "return": 1.605836244222513,
+        "cagr": 0.18814783683031444,
+        "mdd": -0.19035087719298227,
+        "sharpe": 0.9562312222478742,
+        "calmar": 0.9884264239011921,
+        "turnover_annual": 5.2173026973026975,
+        "fills": 29,
+        "completed_trades": 14,
+        "win_rate": 0.7857142857142857,
+        "average_win": 0.10713222844297454,
+        "average_loss": -0.03419200967041591,
+        "exposure": 0.25,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.4535923839699584,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.0
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3076923076923077
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.5416666666666666
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.625
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.2
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4_plus_cont": {
+        "sessions": 1400,
+        "return": 2.4595256803860273,
+        "cagr": 0.25032518909180523,
+        "mdd": -0.20541597979412407,
+        "sharpe": 1.0449688469136975,
+        "calmar": 1.2186256850255317,
+        "turnover_annual": 8.455684315684318,
+        "fills": 47,
+        "completed_trades": 23,
+        "win_rate": 0.6086956521739131,
+        "average_win": 0.12957332113214762,
+        "average_loss": -0.039420090971525386,
+        "exposure": 0.3514285714285714,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.6384665214603749,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.7209302325581395
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.75
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 1.0
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.5416666666666666
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.4
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged20": {
+        "sessions": 1400,
+        "return": 1.8122218095680505,
+        "cagr": 0.20456134676462345,
+        "mdd": -0.19035087719298238,
+        "sharpe": 0.9486269889222996,
+        "calmar": 1.074654079777285,
+        "turnover_annual": 6.5411459331573,
+        "fills": 63,
+        "completed_trades": 23,
+        "win_rate": 0.6086956521739131,
+        "average_win": 0.10071384298030288,
+        "average_loss": -0.026017876332854364,
+        "exposure": 0.29252609527283396,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.5056495393776312,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.6097564493496826
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5434782608695652
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.5197145326750022
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.4835376112487399
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.7388478876151399
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.32721869708314816
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.33035203892627674
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.364301364875956
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.885700696360552
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.1909965968187719
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged20_no_fast": {
+        "sessions": 1400,
+        "return": 0.9480062669350455,
+        "cagr": 0.1275252152683206,
+        "mdd": -0.22500567420002116,
+        "sharpe": 0.7147200789271712,
+        "calmar": 0.5667644414822879,
+        "turnover_annual": 6.217688300677184,
+        "fills": 57,
+        "completed_trades": 20,
+        "win_rate": 0.55,
+        "average_win": 0.09045076753713319,
+        "average_loss": -0.02551511533002346,
+        "exposure": 0.27541502574967786,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.44171475414781913,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.6097564493496826
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.5283248978596256
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.14595310519668864
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.4835376112487399
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.4951216546964451
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.06477272727272727
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.33035203892627674
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.364301364875956
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.885700696360552
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.19099659681877187
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "staged30": {
+        "sessions": 1400,
+        "return": 1.3264107939768373,
+        "cagr": 0.16413555261101553,
+        "mdd": -0.19035087719298238,
+        "sharpe": 0.8175584399312499,
+        "calmar": 0.8622789399841373,
+        "turnover_annual": 5.469302191872128,
+        "fills": 54,
+        "completed_trades": 20,
+        "win_rate": 0.6,
+        "average_win": 0.09655523398290604,
+        "average_loss": -0.022653629055158192,
+        "exposure": 0.23751329906253804,
+        "completed_up_legs": 14,
+        "mid_leg_exposure": 0.3712190613173057,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2021-03-25",
+            "end": "2021-07-08",
+            "strength": 0.3206171958908264,
+            "exposure": 0.6395895817342835
+          },
+          {
+            "start": "2021-10-12",
+            "end": "2021-11-22",
+            "strength": 0.12172291740880237,
+            "exposure": 0.13015623864394685
+          },
+          {
+            "start": "2022-04-26",
+            "end": "2022-08-11",
+            "strength": 0.3514347921250591,
+            "exposure": 0.12640880319066666
+          },
+          {
+            "start": "2022-10-11",
+            "end": "2022-11-04",
+            "strength": 0.20177207249591134,
+            "exposure": 0.3090460494487472
+          },
+          {
+            "start": "2022-12-23",
+            "end": "2023-04-20",
+            "strength": 0.2657684576519803,
+            "exposure": 0.11109451484773618
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 0.6959514393910279
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.32721869708314816
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          },
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.2299322119134009
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.4455998337297189
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.20031690512606856
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.7907559865147631
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.19099659681877193
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "yearly_walk_forward": [
+    {
+      "year": 2023,
+      "chosen_in_prior_years": "v4",
+      "result": {
+        "sessions": 242,
+        "return": 0.045687597155474435,
+        "cagr": 0.04761978232250419,
+        "mdd": -0.0961471346867121,
+        "sharpe": 0.453519686684533,
+        "calmar": 0.49528030635202513,
+        "turnover_annual": 6.244813038201468,
+        "fills": 6,
+        "completed_trades": 3,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.042961098791792995,
+        "average_loss": -0.03764093049807338,
+        "exposure": 0.2066115702479339,
+        "completed_up_legs": 0,
+        "mid_leg_exposure": null,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": []
+      },
+      "v4": {
+        "sessions": 242,
+        "return": 0.045687597155474435,
+        "cagr": 0.04761978232250419,
+        "mdd": -0.0961471346867121,
+        "sharpe": 0.453519686684533,
+        "calmar": 0.49528030635202513,
+        "turnover_annual": 6.244813038201468,
+        "fills": 6,
+        "completed_trades": 3,
+        "win_rate": 0.6666666666666666,
+        "average_win": 0.042961098791792995,
+        "average_loss": -0.03764093049807338,
+        "exposure": 0.2066115702479339,
+        "completed_up_legs": 0,
+        "mid_leg_exposure": null,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": []
+      }
+    },
+    {
+      "year": 2024,
+      "chosen_in_prior_years": "v4",
+      "result": {
+        "sessions": 242,
+        "return": 0.4709985887435033,
+        "cagr": 0.494646131320603,
+        "mdd": -0.19035087719298238,
+        "sharpe": 1.2291222801178714,
+        "calmar": 2.598601795877823,
+        "turnover_annual": 8.326417384268625,
+        "fills": 8,
+        "completed_trades": 4,
+        "win_rate": 0.5,
+        "average_win": 0.27598729591851356,
+        "average_loss": -0.0352506272353601,
+        "exposure": 0.30991735537190085,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.8666666666666667,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 242,
+        "return": 0.4709985887435033,
+        "cagr": 0.494646131320603,
+        "mdd": -0.19035087719298238,
+        "sharpe": 1.2291222801178714,
+        "calmar": 2.598601795877823,
+        "turnover_annual": 8.326417384268625,
+        "fills": 8,
+        "completed_trades": 4,
+        "win_rate": 0.5,
+        "average_win": 0.27598729591851356,
+        "average_loss": -0.0352506272353601,
+        "exposure": 0.30991735537190085,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.8666666666666667,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2024-02-02",
+            "end": "2024-03-18",
+            "strength": 0.22570202402696715,
+            "exposure": 1.0
+          },
+          {
+            "start": "2024-09-23",
+            "end": "2024-10-08",
+            "strength": 0.5923892759392886,
+            "exposure": 0.6
+          },
+          {
+            "start": "2024-10-16",
+            "end": "2024-11-11",
+            "strength": 0.22627870593474841,
+            "exposure": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "chosen_in_prior_years": "v4",
+      "result": {
+        "sessions": 243,
+        "return": 0.4662068529240704,
+        "cagr": 0.48713578596385143,
+        "mdd": -0.10537334263782283,
+        "sharpe": 1.817331571422951,
+        "calmar": 4.622950869445024,
+        "turnover_annual": 9.328153328153329,
+        "fills": 9,
+        "completed_trades": 4,
+        "win_rate": 0.75,
+        "average_win": 0.16179466720775237,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.4897119341563786,
+        "completed_up_legs": 2,
+        "mid_leg_exposure": 0.48289473684210527,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 243,
+        "return": 0.4662068529240704,
+        "cagr": 0.48713578596385143,
+        "mdd": -0.10537334263782283,
+        "sharpe": 1.817331571422951,
+        "calmar": 4.622950869445024,
+        "turnover_annual": 9.328153328153329,
+        "fills": 9,
+        "completed_trades": 4,
+        "win_rate": 0.75,
+        "average_win": 0.16179466720775237,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.4897119341563786,
+        "completed_up_legs": 2,
+        "mid_leg_exposure": 0.48289473684210527,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          }
+        ]
+      }
+    },
+    {
+      "year": 2026,
+      "chosen_in_prior_years": "staged30",
+      "result": {
+        "sessions": 223,
+        "return": 0.12312842903049015,
+        "cagr": 0.1402169859762128,
+        "mdd": -0.17260302055832322,
+        "sharpe": 0.6264822181320643,
+        "calmar": 0.8123669303274617,
+        "turnover_annual": 7.776497887522316,
+        "fills": 12,
+        "completed_trades": 4,
+        "win_rate": 0.75,
+        "average_win": 0.06316669811502111,
+        "average_loss": -0.05450427122191859,
+        "exposure": 0.29492820820110216,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.32725086111117835,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.7907559865147631
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.1909965968187719
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "v4": {
+        "sessions": 223,
+        "return": 0.17871900586122735,
+        "cagr": 0.20419501683093033,
+        "mdd": -0.13168221739650288,
+        "sharpe": 1.0340499641276377,
+        "calmar": 1.5506650849908394,
+        "turnover_annual": 5.6468374674652715,
+        "fills": 5,
+        "completed_trades": 2,
+        "win_rate": 1.0,
+        "average_win": 0.091700251458803,
+        "average_loss": null,
+        "exposure": 0.19730941704035873,
+        "completed_up_legs": 3,
+        "mid_leg_exposure": 0.31746031746031744,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "stress": {
+    "v4": {
+      "fee_bps_0_delay_1": {
+        "sessions": 466,
+        "return": 0.9183470090360635,
+        "cagr": 0.4223263038860223,
+        "mdd": -0.12994384345735688,
+        "sharpe": 1.6579559660948733,
+        "calmar": 3.2500678189083683,
+        "turnover_annual": 8.111587982832617,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.12847512034098837,
+        "average_loss": -0.03013698630136985,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "fee_bps_10_delay_1": {
+        "sessions": 466,
+        "return": 0.8897874783482895,
+        "cagr": 0.41083602333537295,
+        "mdd": -0.131682217396503,
+        "sharpe": 1.623261847107674,
+        "calmar": 3.119905112915294,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.1262204247958516,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "fee_bps_25_delay_1": {
+        "sessions": 466,
+        "return": 0.8477467602173094,
+        "cagr": 0.39377577739314584,
+        "mdd": -0.13428327565956455,
+        "sharpe": 1.5707554024932489,
+        "calmar": 2.9324260631789145,
+        "turnover_annual": 8.100799503387455,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.1228468155013825,
+        "average_loss": -0.034974208314829114,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "fee_bps_50_delay_1": {
+        "sessions": 466,
+        "return": 0.7797550768785246,
+        "cagr": 0.3658026190957486,
+        "mdd": -0.138601118646836,
+        "sharpe": 1.4821391293447674,
+        "calmar": 2.6392472345611853,
+        "turnover_annual": 8.09006469796938,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.7142857142857143,
+        "average_win": 0.14069811969100163,
+        "average_loss": -0.01989944496589341,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "fee_bps_10_delay_2": {
+        "sessions": 466,
+        "return": 0.7589494010978999,
+        "cagr": 0.35714506938573165,
+        "mdd": -0.1436327322639963,
+        "sharpe": 1.4586902547900118,
+        "calmar": 2.4865158780750662,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.5714285714285714,
+        "average_win": 0.18157121546958432,
+        "average_loss": -0.019746958259608816,
+        "exposure": 0.3927038626609442,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.3748538011695906,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.35
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.42857142857142855
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9047619047619048
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n15_stage1_atr1.0_confirm3": {
+        "sessions": 466,
+        "return": 0.8970297421709135,
+        "cagr": 0.4137572881178275,
+        "mdd": -0.1933508547937849,
+        "sharpe": 1.6039488812561993,
+        "calmar": 2.1399299659632405,
+        "turnover_annual": 9.1882709565113,
+        "fills": 17,
+        "completed_trades": 8,
+        "win_rate": 0.75,
+        "average_win": 0.14110090754644278,
+        "average_loss": -0.05154779522965153,
+        "exposure": 0.40772532188841204,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.4133458646616541,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.45
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 1.0
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n20_stage1_atr1.0_confirm3": {
+        "sessions": 466,
+        "return": 0.8897874783482895,
+        "cagr": 0.41083602333537295,
+        "mdd": -0.131682217396503,
+        "sharpe": 1.623261847107674,
+        "calmar": 3.119905112915294,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.1262204247958516,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.3948497854077253,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n30_stage1_atr1.0_confirm3": {
+        "sessions": 466,
+        "return": 0.7259298130082266,
+        "cagr": 0.3433079918526538,
+        "mdd": -0.13168221739650288,
+        "sharpe": 1.491748574715977,
+        "calmar": 2.607094554148745,
+        "turnover_annual": 5.94525646027792,
+        "fills": 11,
+        "completed_trades": 5,
+        "win_rate": 1.0,
+        "average_win": 0.12849975879488112,
+        "average_loss": null,
+        "exposure": 0.31759656652360513,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.28715538847117794,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.3
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.8571428571428571
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n20_stage1_atr0.75_confirm3": {
+        "sessions": 466,
+        "return": 0.8568068940839217,
+        "cagr": 0.3974673518234553,
+        "mdd": -0.13168221739650277,
+        "sharpe": 1.5833153011898238,
+        "calmar": 3.0183828893665887,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.12310264285895071,
+        "average_loss": -0.03207477454052787,
+        "exposure": 0.3927038626609442,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n20_stage1_atr1.25_confirm3": {
+        "sessions": 466,
+        "return": 0.9242255189560029,
+        "cagr": 0.42468161738537624,
+        "mdd": -0.12212212212212215,
+        "sharpe": 1.664721796000414,
+        "calmar": 3.477515866950744,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.1297902955689417,
+        "average_loss": -0.03207477454052776,
+        "exposure": 0.3969957081545064,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n20_stage1_atr1.0_confirm2": {
+        "sessions": 466,
+        "return": 0.69001806679224,
+        "cagr": 0.32812019647570434,
+        "mdd": -0.131682217396503,
+        "sharpe": 1.4561409823922677,
+        "calmar": 2.491757831565935,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.10017032591079593,
+        "average_loss": -0.024783435742339766,
+        "exposure": 0.34549356223175964,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.39707602339181286,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.5657894736842105
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      },
+      "n20_stage1_atr1.0_confirm4": {
+        "sessions": 466,
+        "return": 0.8285075543285527,
+        "cagr": 0.38590904132376314,
+        "mdd": -0.131682217396503,
+        "sharpe": 1.5323067562529329,
+        "calmar": 2.930608619398989,
+        "turnover_annual": 8.107266124433506,
+        "fills": 15,
+        "completed_trades": 7,
+        "win_rate": 0.8571428571428571,
+        "average_win": 0.12259596635365999,
+        "average_loss": -0.048480286836451114,
+        "exposure": 0.4055793991416309,
+        "completed_up_legs": 6,
+        "mid_leg_exposure": 0.40365497076023393,
+        "blocked": {},
+        "pending_at_end": null,
+        "main_leg_details": [
+          {
+            "start": "2025-01-06",
+            "end": "2025-02-26",
+            "strength": 0.20039202735669148,
+            "exposure": 0.4
+          },
+          {
+            "start": "2025-04-07",
+            "end": "2025-10-09",
+            "strength": 0.6653645974225522,
+            "exposure": 0.6052631578947368
+          },
+          {
+            "start": "2025-11-21",
+            "end": "2026-01-27",
+            "strength": 0.21009775786845863,
+            "exposure": 0.4642857142857143
+          },
+          {
+            "start": "2026-04-03",
+            "end": "2026-05-25",
+            "strength": 0.509333630523559,
+            "exposure": 0.9523809523809523
+          },
+          {
+            "start": "2026-06-08",
+            "end": "2026-06-30",
+            "strength": 0.38287704266020284,
+            "exposure": 0.0
+          },
+          {
+            "start": "2026-08-03",
+            "end": "2026-08-18",
+            "strength": 0.15324974724545837,
+            "exposure": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "index_only_from_official_launch": {
+    "buy_hold": {
+      "sessions": 1545,
+      "return": -0.08571793994064036,
+      "cagr": -0.01451069420933171,
+      "mdd": -0.6037490525693088,
+      "sharpe": 0.11846198597201577,
+      "calmar": -0.02403431383880461,
+      "turnover_annual": 0.16294385226424063,
+      "fills": 1,
+      "completed_trades": 0,
+      "win_rate": null,
+      "average_win": null,
+      "average_loss": null,
+      "exposure": 1.0,
+      "completed_up_legs": 16,
+      "mid_leg_exposure": 1.0,
+      "blocked": {},
+      "pending_at_end": null,
+      "main_leg_details": [
+        {
+          "start": "2020-07-27",
+          "end": "2020-08-03",
+          "strength": 0.18063760440008148,
+          "exposure": 1.0
+        },
+        {
+          "start": "2020-09-10",
+          "end": "2021-01-25",
+          "strength": 0.1706074879510071,
+          "exposure": 1.0
+        },
+        {
+          "start": "2021-03-25",
+          "end": "2021-07-08",
+          "strength": 0.3206171958908264,
+          "exposure": 1.0
+        },
+        {
+          "start": "2021-10-12",
+          "end": "2021-11-22",
+          "strength": 0.12172291740880237,
+          "exposure": 1.0
+        },
+        {
+          "start": "2022-04-26",
+          "end": "2022-08-11",
+          "strength": 0.3514347921250591,
+          "exposure": 1.0
+        },
+        {
+          "start": "2022-10-11",
+          "end": "2022-11-04",
+          "strength": 0.20177207249591134,
+          "exposure": 1.0
+        },
+        {
+          "start": "2022-12-23",
+          "end": "2023-04-20",
+          "strength": 0.2657684576519803,
+          "exposure": 1.0
+        },
+        {
+          "start": "2024-02-02",
+          "end": "2024-03-18",
+          "strength": 0.22570202402696715,
+          "exposure": 1.0
+        },
+        {
+          "start": "2024-09-23",
+          "end": "2024-10-08",
+          "strength": 0.5923892759392886,
+          "exposure": 1.0
+        },
+        {
+          "start": "2024-10-16",
+          "end": "2024-11-11",
+          "strength": 0.22627870593474841,
+          "exposure": 1.0
+        },
+        {
+          "start": "2025-01-06",
+          "end": "2025-02-26",
+          "strength": 0.20039202735669148,
+          "exposure": 1.0
+        },
+        {
+          "start": "2025-04-07",
+          "end": "2025-10-09",
+          "strength": 0.6653645974225522,
+          "exposure": 1.0
+        },
+        {
+          "start": "2025-11-21",
+          "end": "2026-01-27",
+          "strength": 0.21009775786845863,
+          "exposure": 1.0
+        },
+        {
+          "start": "2026-04-03",
+          "end": "2026-05-25",
+          "strength": 0.509333630523559,
+          "exposure": 1.0
+        },
+        {
+          "start": "2026-06-08",
+          "end": "2026-06-30",
+          "strength": 0.38287704266020284,
+          "exposure": 1.0
+        },
+        {
+          "start": "2026-08-03",
+          "end": "2026-08-18",
+          "strength": 0.15324974724545837,
+          "exposure": 1.0
+        }
+      ]
+    },
+    "v4": {
+      "sessions": 1545,
+      "return": 2.695352941149414,
+      "cagr": 0.2376234769048644,
+      "mdd": -0.14480892994911965,
+      "sharpe": 1.1539945491189938,
+      "calmar": 1.6409449126400995,
+      "turnover_annual": 6.357906171498405,
+      "fills": 39,
+      "completed_trades": 19,
+      "win_rate": 0.7368421052631579,
+      "average_win": 0.12008620759253337,
+      "average_loss": -0.03594345471337779,
+      "exposure": 0.27702265372168283,
+      "completed_up_legs": 16,
+      "mid_leg_exposure": 0.49541824856112615,
+      "blocked": {},
+      "pending_at_end": null,
+      "main_leg_details": [
+        {
+          "start": "2020-07-27",
+          "end": "2020-08-03",
+          "strength": 0.18063760440008148,
+          "exposure": 0.0
+        },
+        {
+          "start": "2020-09-10",
+          "end": "2021-01-25",
+          "strength": 0.1706074879510071,
+          "exposure": 0.10909090909090909
+        },
+        {
+          "start": "2021-03-25",
+          "end": "2021-07-08",
+          "strength": 0.3206171958908264,
+          "exposure": 0.0
+        },
+        {
+          "start": "2021-10-12",
+          "end": "2021-11-22",
+          "strength": 0.12172291740880237,
+          "exposure": 0.75
+        },
+        {
+          "start": "2022-04-26",
+          "end": "2022-08-11",
+          "strength": 0.3514347921250591,
+          "exposure": 0.5434782608695652
+        },
+        {
+          "start": "2022-10-11",
+          "end": "2022-11-04",
+          "strength": 0.20177207249591134,
+          "exposure": 1.0
+        },
+        {
+          "start": "2022-12-23",
+          "end": "2023-04-20",
+          "strength": 0.2657684576519803,
+          "exposure": 0.5416666666666666
+        },
+        {
+          "start": "2024-02-02",
+          "end": "2024-03-18",
+          "strength": 0.22570202402696715,
+          "exposure": 1.0
+        },
+        {
+          "start": "2024-09-23",
+          "end": "2024-10-08",
+          "strength": 0.5923892759392886,
+          "exposure": 0.6
+        },
+        {
+          "start": "2024-10-16",
+          "end": "2024-11-11",
+          "strength": 0.22627870593474841,
+          "exposure": 1.0
+        },
+        {
+          "start": "2025-01-06",
+          "end": "2025-02-26",
+          "strength": 0.20039202735669148,
+          "exposure": 0.4
+        },
+        {
+          "start": "2025-04-07",
+          "end": "2025-10-09",
+          "strength": 0.6653645974225522,
+          "exposure": 0.5657894736842105
+        },
+        {
+          "start": "2025-11-21",
+          "end": "2026-01-27",
+          "strength": 0.21009775786845863,
+          "exposure": 0.4642857142857143
+        },
+        {
+          "start": "2026-04-03",
+          "end": "2026-05-25",
+          "strength": 0.509333630523559,
+          "exposure": 0.9523809523809523
+        },
+        {
+          "start": "2026-06-08",
+          "end": "2026-06-30",
+          "strength": 0.38287704266020284,
+          "exposure": 0.0
+        },
+        {
+          "start": "2026-08-03",
+          "end": "2026-08-18",
+          "strength": 0.15324974724545837,
+          "exposure": 0.0
+        }
+      ]
+    }
+  },
+  "ETF_signal_and_fill_same_instrument_diagnostic": {
+    "v4": {
+      "sessions": 1400,
+      "return": 2.4677743939900534,
+      "cagr": 0.25086128315685774,
+      "mdd": -0.19035087719298227,
+      "sharpe": 1.1139079069016842,
+      "calmar": 1.317888768658148,
+      "turnover_annual": 7.016403596403597,
+      "fills": 39,
+      "completed_trades": 19,
+      "win_rate": 0.7368421052631579,
+      "average_win": 0.11597197750633803,
+      "average_loss": -0.03637904397984757,
+      "exposure": 0.3028571428571429,
+      "completed_up_legs": 0,
+      "mid_leg_exposure": null,
+      "blocked": {},
+      "pending_at_end": null,
+      "main_leg_details": []
+    },
+    "buy_hold": {
+      "sessions": 1400,
+      "return": 0.04767959313413872,
+      "cagr": 0.00841924953372386,
+      "mdd": -0.5964071856287425,
+      "sharpe": 0.19141075832279422,
+      "calmar": 0.014116613174014907,
+      "turnover_annual": 0.17982017982017987,
+      "fills": 1,
+      "completed_trades": 0,
+      "win_rate": null,
+      "average_win": null,
+      "average_loss": null,
+      "exposure": 1.0,
+      "completed_up_legs": 0,
+      "mid_leg_exposure": null,
+      "blocked": {},
+      "pending_at_end": null,
+      "main_leg_details": []
+    }
+  }
+}

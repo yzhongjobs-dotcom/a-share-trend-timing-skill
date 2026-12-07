@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股趋势择时"
+  short_description: "对已选 ETF 做有证据、可复现的日线趋势择时"
+  default_prompt: "使用 $astar-trend-timing，根据已核验的最新收盘数据检查我选定的标的，简洁列出信号和下一触发条件。"

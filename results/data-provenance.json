@@ -1,0 +1,202 @@
+{
+  "requested_asof": "2026-12-04",
+  "series": {
+    "index.csv": {
+      "rows": 1678,
+      "first": "2020-01-02",
+      "last": "2026-12-04",
+      "canonical_sha256": "390cee1a0e233f5fde2eb07493cb103f03cc6b9babf1ed0238679fd9a18fb1fc",
+      "quote_requests": [
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,2020-01-01,2021-12-31,640,qfq",
+          "bytes": 37068,
+          "sha256": "557d68d84e2c54681846e4f48bd2214591d884550ac402c2ceae497be791c5b8",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,2022-01-01,2023-12-31,640,qfq",
+          "bytes": 36370,
+          "sha256": "bd7f009c151937433fc2a5943b1081d5a3028f101f0e14f182f0cb89b6dba8f6",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,2024-01-01,2025-12-31,640,qfq",
+          "bytes": 36165,
+          "sha256": "b72ecf8438ed2a6ed5d3c8c27b5f122fa7276e336893e5619fa1d8edd9c1c4b5",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,2026-01-01,2026-12-04,640,qfq",
+          "bytes": 17941,
+          "sha256": "928f117421d5a31ca5dbd987f536015203fdd9e99b43ae52ee6110bbefba5946",
+          "key": "day"
+        }
+      ],
+      "amount_requests": [
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh000688,day,2020-01-01,2021-12-31,640,qfq",
+          "bytes": 52780,
+          "sha256": "1f2b4c6796d8724d1ba45130bc098b7a3c9a7be8f46cc4dd89775913fcd2cfdd",
+          "key": "day"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh000688,day,2022-01-01,2023-12-31,640,qfq",
+          "bytes": 68342,
+          "sha256": "3fbb3c59ce93f08f59ebdb88dc004d2f5e0d104c6b28933b24aaf29a9ff16638",
+          "key": "day"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh000688,day,2024-01-01,2025-12-31,640,qfq",
+          "bytes": 67678,
+          "sha256": "10ba06ae395628b45feba71eb1b1981e73cab9338da4fc15c82f7ba60ec6d736",
+          "key": "day"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh000688,day,2026-01-01,2026-12-04,640,qfq",
+          "bytes": 68676,
+          "sha256": "815aaf28d545d5371225e4205327355d73c34267ef8128237f367c465aab5360",
+          "key": "day"
+        }
+      ]
+    },
+    "etf-raw.csv": {
+      "rows": 1469,
+      "first": "2020-11-16",
+      "last": "2026-12-04",
+      "canonical_sha256": "14235579746a35ebef2d7f80f16a4cf48b88a3bc28982ed9d7b249c242f54d04",
+      "quote_requests": [
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2020-01-01,2021-12-31,640,",
+          "bytes": 18539,
+          "sha256": "ae1b922d9cdf50df570c7053c011ed9412c7e6a534ba00e31cbb14fc5b435c41",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2022-01-01,2023-12-31,640,",
+          "bytes": 31510,
+          "sha256": "108c0a3da7478f6c80ecad90e8fc81cd827386227a1508ef3142473a424a6af1",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2024-01-01,2025-12-31,640,",
+          "bytes": 31715,
+          "sha256": "699a7d234643abb6ce7f7e07d5994ca166924594f5cbd1ee0669a74e14478d6c",
+          "key": "day"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2026-01-01,2026-12-04,640,",
+          "bytes": 15468,
+          "sha256": "213af7da1d39af382a32e00ec287e15160bb69cacfb159bb26df2b70759a6108",
+          "key": "day"
+        }
+      ],
+      "amount_requests": [
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2020-01-01,2021-12-31,640,qfq",
+          "bytes": 25044,
+          "sha256": "87e484dcb401f982b9e41f0c680f480f3b166b8ea6ca45ad6b7cce27756069c4",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2022-01-01,2023-12-31,640,qfq",
+          "bytes": 56223,
+          "sha256": "f295d5639a62fc61c35263af4645ab904aa06505b1f9c08db75e7731cf3a6959",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2024-01-01,2025-12-31,640,qfq",
+          "bytes": 56800,
+          "sha256": "9d8cd0bae634d6226cd12f1742846d03b752653f6dcaf519a2f7d27b1b7993e3",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2026-01-01,2026-12-04,640,qfq",
+          "bytes": 56914,
+          "sha256": "305dd530b88457e9ee50194a49cce6b959ace8c3ea44f2088b10c7edff99dce4",
+          "key": "qfqday"
+        }
+      ]
+    },
+    "etf-adjusted.csv": {
+      "rows": 1469,
+      "first": "2020-11-16",
+      "last": "2026-12-04",
+      "canonical_sha256": "14235579746a35ebef2d7f80f16a4cf48b88a3bc28982ed9d7b249c242f54d04",
+      "quote_requests": [
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2020-01-01,2021-12-31,640,qfq",
+          "bytes": 18574,
+          "sha256": "21e6a98df35d3e913ea4c2194ce0bf0dd3a72c449ddabcd13d6f7423d59ec4ff",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2022-01-01,2023-12-31,640,qfq",
+          "bytes": 31546,
+          "sha256": "42be7ebc6ba293c3dcd3e0599215bb0acb0e1eb9772a5736bcb4ecb4441f28d4",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2024-01-01,2025-12-31,640,qfq",
+          "bytes": 31751,
+          "sha256": "32f65a5734cbbc10bf7fab803e66560f260bb1a51cb75ce0535917848a574487",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588000,day,2026-01-01,2026-12-04,640,qfq",
+          "bytes": 15503,
+          "sha256": "f71233d956f78c3d7efa23f19088290365c0a860002f3c4b634196caa82ae4e3",
+          "key": "qfqday"
+        }
+      ],
+      "amount_requests": [
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2020-01-01,2021-12-31,640,qfq",
+          "bytes": 25044,
+          "sha256": "87e484dcb401f982b9e41f0c680f480f3b166b8ea6ca45ad6b7cce27756069c4",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2022-01-01,2023-12-31,640,qfq",
+          "bytes": 56223,
+          "sha256": "f295d5639a62fc61c35263af4645ab904aa06505b1f9c08db75e7731cf3a6959",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2024-01-01,2025-12-31,640,qfq",
+          "bytes": 56800,
+          "sha256": "9d8cd0bae634d6226cd12f1742846d03b752653f6dcaf519a2f7d27b1b7993e3",
+          "key": "qfqday"
+        },
+        {
+          "url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?_var=kline_dayqfq&param=sh588000,day,2026-01-01,2026-12-04,640,qfq",
+          "bytes": 56914,
+          "sha256": "305dd530b88457e9ee50194a49cce6b959ace8c3ea44f2088b10c7edff99dce4",
+          "key": "qfqday"
+        }
+      ]
+    }
+  },
+  "eastmoney_crosscheck": {
+    "index.csv": {
+      "requests": {},
+      "coverage": 0,
+      "overlap": 0,
+      "max_ohlc_absolute_delta": null,
+      "amount_relative_delta_over_1pc_sessions": 0,
+      "amount_max_relative_delta": null
+    },
+    "etf-raw.csv": {
+      "requests": {
+        "url": "https://7.push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.588000&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=0&beg=20201116&end=20261204&lmt=2000",
+        "bytes": 121498,
+        "sha256": "b5084e45bdea564837e573f4d694e2728e81271ba765078cc38845725093d1bb"
+      },
+      "coverage": 1469,
+      "overlap": 1469,
+      "max_ohlc_absolute_delta": 0.0,
+      "amount_relative_delta_over_1pc_sessions": 0,
+      "amount_max_relative_delta": 1.8188042271608531e-07
+    }
+  },
+  "fetched_utc": "2026-12-07T05:51:56.157061+00:00"
+}
