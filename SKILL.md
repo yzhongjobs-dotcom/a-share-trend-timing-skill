@@ -1,6 +1,6 @@
 ---
 name: astar-trend-timing
-description: Evaluate buy, hold, exit and re-entry timing for a user-selected A-share ETF using frozen, evidence-checked STAR50 V4 trend rules. Use for daily signal checks and versioned strategy research, not industry selection, personalized allocation, or order submission.
+description: Evaluate buy, hold, exit and re-entry timing for a user-selected A-share ETF using frozen, evidence-checked STAR50 V4 trend rules. Use for STAR50/588000 paper signal checks, ETF transfer validation and versioned strategy research, not industry selection, personalized allocation, or order submission.
 ---
 
 # A股趋势择时
@@ -8,7 +8,7 @@ description: Evaluate buy, hold, exit and re-entry timing for a user-selected A-
 策略目标是跨行情的长期实盘可用性。默认使用 **V4 研究基线**；仓位模块和延续入场尚未验证到足以替换。先读 [规则](references/rules.md)，研究或修改时再读 [实验协议](PROTOCOL.md)、[研究结果](REPORT.md) 和 [证据](references/evidence.md)。
 
 ## 日常使用
-1. 接收用户自己选定的 ETF、交易所、用来判断的指数/ETF、现在是空仓/快反/趋势，以及快反持仓的入场会话、入场价和快反日最低价。明确数据系列；指数的止损阈值使用**信号指数**的成交对应会话开盘参照价，不拿 ETF 价格与指数点位直接混比。用户选的标的若不是科创50/588000，明确是未经该标的验证的迁移，不套用仓位结论。含管理资金问题时作情景说明，不替用户定真实仓位，不下单。
+1. 接收用户自己选定的 ETF、交易所、用来判断的指数/ETF、现在是空仓/快反/趋势，以及快反持仓的入场会话、入场价和快反日最低价。明确数据系列；指数的止损阈值使用**信号指数**的成交对应会话开盘参照价，不拿 ETF 价格与指数点位直接混比。科创50指数作信号、588000 作执行标的是当前研究基线。对其他 ETF，不默认给 V4 的确定性买卖或持有结论，也不套用仓位；只有核实该标的数据与规则后，才可在用户要求时给明确标注的纸面推演。沪深300ETF、创业板ETF 的迁移结果不一致，见 [第 3 轮报告](experiments/iteration-03/ITERATION03_REPORT.md)。含管理资金问题时作情景说明，不替用户定真实仓位，不下单。
 2. 查交易所交易日历和经核验的行情时间戳。要判断正式信号，检查最新已完成的收盘日 OHLC 和实际成交额、至少 55 个交易日连续历史、量价口径和当前持仓状态；优先官方或与独立源交叉验证，不把实时价、净值、昨收或收盘估算冒充完整日线。日期标明 Asia/Shanghai。需要盘中判断时仅列条件，不作收盘确认。无法核验、数据不一致或缺状态时明确写「数据不足，不能判定」，不要输出「持有」。
 3. 按 [冻结规则](references/rules.md) 先检查退出，再检查转状态，最后检查新信号；加仓条件不存在，快反转趋势不重复买。给出判定及触发/未触发的关键数字，注明收盘信号、下一可交易时点与涨跌停/流动性可能不可成交，不承诺成交。
 4. 回复采用：**截至〔日期/时间、标的〕：〔空仓等待/快反信号/突破信号/维持原研究状态/退出信号/数据不足〕。依据：<最关键的 1–2 项>。下一触发：<条件>。** 对连续确认注明第几天，出场和重新入场分别说明；不要用复杂指标堆结论。
