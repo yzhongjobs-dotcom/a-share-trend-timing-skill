@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "sessions": 1400,
+    "completed_trades": 17,
+    "fills": 35,
+    "return": 2.764241399376334,
+    "mdd": -0.19035087719298238,
+    "sharpe": 1.1879388417182724
+  },
+  "reproduced": {
+    "sessions": 1400,
+    "completed_trades": 17,
+    "fills": 35,
+    "return": 2.764241399376334,
+    "mdd": -0.19035087719298238,
+    "sharpe": 1.1879388417182724
+  },
+  "source_sha256": {
+    "index.csv": "390cee1a0e233f5fde2eb07493cb103f03cc6b9babf1ed0238679fd9a18fb1fc",
+    "etf-raw.csv": "14235579746a35ebef2d7f80f16a4cf48b88a3bc28982ed9d7b249c242f54d04",
+    "etf-adjusted.csv": "14235579746a35ebef2d7f80f16a4cf48b88a3bc28982ed9d7b249c242f54d04"
+  },
+  "cutoff": "2026-12-04"
+}
